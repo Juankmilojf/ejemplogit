@@ -533,4 +533,4 @@ print("bot_callcenter_texto('demo')         # Ver demostración")
 print("bot_callcenter_texto('interactivo') # Usar el bot interactivamente")
 print("probar_consulta('mi consulta')      # Probar una consulta rápida")
 
-bot_callcenter_texto('demo') 
+probar_consulta('mi consulta')
